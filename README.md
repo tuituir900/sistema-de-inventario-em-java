@@ -63,7 +63,7 @@ O objetivo é permitir que o usuário gerencie os itens sem precisar interagir d
 1. Clone o repositório:
 
    ```bash
-   git clone URL_DO_REPOSITORIO
+   [git clone URL_DO_REPOSITORIO](https://github.com/tuituir900/sistema-de-inventario-em-java.git)
    ```
 
 2. Abra o projeto em uma IDE compatível com Java, como IntelliJ IDEA ou Eclipse.
