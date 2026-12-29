@@ -1,0 +1,2 @@
+ARMADURA;efesisos 6;epico;1000.0;1000.0;protege
+MATERIAL;fog;456;32
